@@ -5,7 +5,7 @@ function cdnLink (repo, path) {
 	var repos = {
 		//emojione: 'gh/Ranks/emojione@844221d8931592dcc188caa74b7cad085a186bc8/',
 		delan: 'gh/delan/charming@7e6545fe5c22be3d66423466978f2b6f8e795b22/', //fonts no longer in use there
-		noto: 'gh/notofonts/notofonts.github.io@16bf95635582376939a3de0cc763bf7fc0b5df59/',
+		noto: 'gh/notofonts/notofonts.github.io@4cf78353cd1668040ba8efa13029cd910fcdf9e2/',
 		cjk: 'gh/notofonts/noto-cjk@9b0f1436e455d902de067a2501422e5dc71ad16b/'
 	};
 	return 'https://cdn.jsdelivr.net/' + repos[repo] + path;
@@ -179,6 +179,7 @@ var webfonts = [], prios = [[], [], ['sans-serif']], orig, fonts = {
 	notoOldUyghur: [noto('OldUyghur', 'Serif'), 0],
 	notoTangut: [noto('Tangut', 'Serif'), 0],
 	notoTibetan: [noto('Tibetan', 'Serif'), 0],
+	notoTodhri: [noto('Todhri', 'Serif'), 0],
 	notoToto: [noto('Toto', 'Serif'), 0],
 	notoYezidi: [noto('Yezidi', 'Serif'), 0],
 
@@ -220,7 +221,7 @@ var webfonts = [], prios = [[], [], ['sans-serif']], orig, fonts = {
 		'notoElbasan',
 		'notoCaucasianAlbanian',
 		'notoVithkuqi',
-		//Todhri
+		'notoTodhri',
 		'notoOldPermic',
 		'notoOgham',
 		'notoShavian'
@@ -372,6 +373,8 @@ var webfonts = [], prios = [[], [], ['sans-serif']], orig, fonts = {
 		'notoMiao',
 		'notoTangut',
 		'notoKhitanSmallScript'
+		//Jurchen
+		//Seal
 	],
 	africa: [
 		'notoEthiopic',

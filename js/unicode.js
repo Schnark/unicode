@@ -190,9 +190,15 @@ function generateSpecialCasingData (data) {
 	var i;
 	store.specialCase = new MapProperty([]);
 	for (i = 0; i < data.length; i++) {
-		store.specialCase.addSequence(new CodepointSequence(data[i][1], 'lowercase', data[i][0]));
-		store.specialCase.addSequence(new CodepointSequence(data[i][3], 'uppercase', data[i][0]));
-		store.specialCase.addSequence(new CodepointSequence(data[i][2], 'titlecase', data[i][0]));
+		if (data[i][1]) {
+			store.specialCase.addSequence(new CodepointSequence(data[i][1], 'lowercase', data[i][0]));
+		}
+		if (data[i][3]) {
+			store.specialCase.addSequence(new CodepointSequence(data[i][3], 'uppercase', data[i][0]));
+		}
+		if (data[i][2]) {
+			store.specialCase.addSequence(new CodepointSequence(data[i][2], 'titlecase', data[i][0]));
+		}
 	}
 }
 
